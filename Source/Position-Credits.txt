@@ -1,0 +1,10 @@
+POSITION head-related impulse responses
+
+Bill Gardner and Keith Martin, HRTF Measurements of a KEMAR Dummy-Head Microphone.
+MIT Media Laboratory, copyright 1994.
+https://sound.media.mit.edu/resources/KEMAR.html
+
+VERGE uses the horizontal slice of the diffuse-field equalized set, at 5 degree
+intervals. Each pair is gain-normalised together, mirrored for 185–355 degrees,
+and resampled at the host sample rate. The MIT dataset requires citing its
+authors in research or commercial use.
